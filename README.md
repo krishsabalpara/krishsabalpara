@@ -16,7 +16,7 @@
 
 Hi, I'm **Krish Sabalpara**, a Full Stack Developer from Surat, Gujarat, India. I build modern, fast and responsive web applications, and I enjoy turning ideas into clean digital experiences with React, JavaScript and modern web technologies.
 
-- 🔭 Currently working on: **YOUR CURRENT PROJECT**
+- 🔭 Currently working on: E-commerce
 - 💼 Available for **freelance web development** projects
 - 🎯 Goal: grow into a skilled full stack engineer and build products people enjoy using
 
@@ -73,7 +73,7 @@ Hi, I'm **Krish Sabalpara**, a Full Stack Developer from Surat, Gujarat, India. 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2F8F6F?style=for-the-badge&logo=vercel&logoColor=white)](https://krishportfolio-omega.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/krish-sabalpara)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krish-sabalpara)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirrshsabalpara275@gmail.com)
 
 *Have a project in mind? Let's build it together.* 🤝
